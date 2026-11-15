@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#03070d">
+  <title>Interactive Neon Login UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="screen">
+    <header class="page-header">
+      <h1>Interactive Neon Login UI</h1>
+    </header>
+
+    <div class="light-bar" aria-hidden="true"></div>
+
+    <section class="login-form" aria-labelledby="formTitle">
+      <div class="terminal-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h2 id="formTitle">ACCESS TERMINAL</h2>
+      <p class="form-subtitle">Authenticate to continue</p>
+
+      <div id="statusMessage" class="status-message" role="status" aria-live="polite">
+        <span class="status-dot"></span>
+        <span id="statusText">SECURE CONNECTION ESTABLISHED</span>
+      </div>
+
+      <form id="loginForm">
+        <label class="field-label" for="username">USERNAME</label>
+        <input id="username" name="username" type="text" placeholder="Enter username"
+          autocomplete="username" required>
+
+        <label class="field-label" for="password">PASSWORD</label>
+        <input id="password" name="password" type="password" placeholder="••••••••"
+          autocomplete="current-password" required>
+
+        <div class="form-meta">
+          <label class="remember">
+            <input id="remember" type="checkbox">
+            <span>Remember Account</span>
+          </label>
+          <a href="#" id="forgotLink">Forgot Account?</a>
+        </div>
+
+        <button class="initialize-button" id="loginButton" type="submit">
+          <span class="button-text">INITIALIZE SESSION</span>
+          <span class="button-loader" aria-hidden="true"></span>
+        </button>
+      </form>
+      <p class="system-foot">SYSTEM AUTHENTICATION <span>● ONLINE</span></p>
+    </section>
+    <p class="page-foot">ENCRYPTED ACCESS PORTAL <span>v1.0.4</span></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
